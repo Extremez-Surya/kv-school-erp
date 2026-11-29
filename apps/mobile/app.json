@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "KV Sec 5 Dwarka",
+    "slug": "kv-dwarka-erp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "in.kvs.dwarka5.erp"
+    },
+    "android": {
+      "package": "in.kvs.dwarka5.erp"
+    }
+  }
+}

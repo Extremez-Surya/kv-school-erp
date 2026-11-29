@@ -1,0 +1,17 @@
+{
+  "name": "kv-school-erp",
+  "private": true,
+  "packageManager": "pnpm@12.21.0",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "typecheck": "turbo run typecheck",
+    "db:generate": "pnpm --filter @kv/api db:generate",
+    "db:migrate": "pnpm --filter @kv/api db:migrate",
+    "db:seed": "pnpm --filter @kv/api db:seed"
+  },
+  "devDependencies": {
+    "turbo": "^2.4.0",
+    "typescript": "^5.7.3"
+  }
+}
